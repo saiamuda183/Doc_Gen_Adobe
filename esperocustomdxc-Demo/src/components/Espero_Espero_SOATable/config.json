@@ -1,0 +1,85 @@
+{
+  "name": "Espero_Espero_SOATable",
+  "label": "SOA Table",
+  "description": "Schedule of Activities in Table format",
+  "organization": "Espero",
+  "version": "1.0.0",
+  "library": "Espero",
+  "allowedApplications": [],
+  "componentKey": "Espero_Espero_SOATable",
+  "type": "Field",
+  "subtype": "Text",
+  "properties": [
+    {
+      "name": "soaTableData",
+      "label": "SOA Table Data",
+      "format": "PROPERTY"
+    },
+    {
+      "name": "proceduresList",
+      "label": "Unique Procedures List",
+      "format": "PROPERTY"
+    },
+    {
+      "name": "categoryField",
+      "label": "Study Period Field",
+      "format": "TEXT"
+    },
+    {
+      "name": "visitField",
+      "label": "Visit Field",
+      "format": "TEXT"
+    },
+    {
+      "name": "weekdayField",
+      "label": "Study Week / Day Field",
+      "format": "TEXT"
+    },
+    {
+      "name": "visitWindowField",
+      "label": "Visit Window Field",
+      "format": "TEXT"
+    },
+    {
+      "name": "label",
+      "label": "Label value",
+      "format": "TEXT"
+    },
+    {
+      "name": "generateImage",
+      "label": "Generate Image",
+      "format": "BOOLEAN"
+    },
+    {
+      "name": "visibility",
+      "label": "Visible",
+      "format": "VISIBILITY"
+    },
+    {
+      "name": "disabled",
+      "label": "Disabled",
+      "format": "DISABLED"
+    },
+    {
+      "name": "required",
+      "label": "Required",
+      "format": "REQUIRED"
+    },
+    {
+      "label": "Advanced",
+      "format": "GROUP",
+      "collapsible": true,
+      "properties": [
+        {
+          "name": "testId",
+          "label": "Test ID",
+          "format": "TEXT",
+          "ignorePattern": "[^-_\\p{N}\\p{L}]",
+          "includeAnnotations": false
+        }
+      ]
+    }
+  ],
+  "defaultConfig": {
+  }
+}
